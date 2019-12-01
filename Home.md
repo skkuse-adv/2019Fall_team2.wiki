@@ -13,4 +13,4 @@ Welcome to the 2019Fall_team2 wiki!
 
 * GREENFIELD VS. BROWNFIELD SOFTWARE DEVELOPMENT. WHAT’S THE DIFFERENCE?
    * https://synoptek.com/insights/it-blogs/greenfield-vs-brownfield-software-development/
-   <img src=https://synoptek.com/wp-content/uploads/2018/09/greenfield-brownfield-banner.png> </img>
+   ![](https://synoptek.com/wp-content/uploads/2018/09/greenfield-brownfield-banner.png) 
