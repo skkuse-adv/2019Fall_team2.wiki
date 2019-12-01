@@ -9,3 +9,8 @@ Welcome to the 2019Fall_team2 wiki!
 * Mobile applications
    * https://play.google.com/store/apps/details?id=kr.co.popone.fitts
    * https://apps.apple.com/kr/app/id1267678661
+
+
+* GREENFIELD VS. BROWNFIELD SOFTWARE DEVELOPMENT. WHAT’S THE DIFFERENCE?
+   * https://synoptek.com/insights/it-blogs/greenfield-vs-brownfield-software-development/
+   <img src=https://synoptek.com/wp-content/uploads/2018/09/greenfield-brownfield-banner.png> </img>
